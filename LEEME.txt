@@ -1,0 +1,15 @@
+PORTAFOLIO DE BRANDON DELGADILLO ARELLANO
+
+La carpeta web contiene la página completa: HTML, CSS, JavaScript, fuentes, iconos, fotos y videos.
+
+PARA VERLA EN TU COMPUTADORA
+1. Descomprime este ZIP.
+2. Abre una terminal en la carpeta descomprimida.
+3. Ejecuta: python3 iniciar.py
+4. Visita http://127.0.0.1:4173 en tu navegador.
+5. Para detener el servidor, presiona Ctrl+C en la terminal.
+
+También puedes abrir web/index.html directamente para una vista básica; el servidor local es preferible para comprobar el video y todas las funciones.
+
+PARA PUBLICARLA
+Sube el contenido de la carpeta web a un alojamiento de páginas estáticas. index.html debe quedar en la raíz del sitio. Conserva la estructura de assets y los demás archivos. Este ZIP no publica la página por sí solo.
