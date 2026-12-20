@@ -1,7 +1,7 @@
 // Public contact details supplied by Brandon.
 const channels = {
   email: 'xplosivedev1@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/delgadillo-arellano-brandon-518794243/',
+  linkedin: 'https://www.linkedin.com/in/brandon-delgadillo-arellano-518794243/',
   github: 'https://github.com/brandonda37'
 };
 
